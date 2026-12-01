@@ -4,9 +4,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>¿Qué explicó el profe?</title>
 
 <style>
+
 * {
     box-sizing: border-box;
 }
@@ -27,7 +29,7 @@ body {
 header {
     background: #172554;
     color: white;
-    padding: 30px;
+    padding: 35px 20px;
     border-radius: 15px;
     text-align: center;
     margin-bottom: 25px;
@@ -35,10 +37,12 @@ header {
 
 h1 {
     margin: 0 0 10px;
+    font-size: 32px;
 }
 
 h2 {
     color: #172554;
+    margin-top: 35px;
 }
 
 .question {
@@ -62,6 +66,7 @@ input[type="text"], textarea {
     font-size: 16px;
     border: 1px solid #cbd5e1;
     border-radius: 8px;
+    font-family: inherit;
 }
 
 textarea {
@@ -78,7 +83,7 @@ textarea:disabled, input:disabled {
 img {
     display: block;
     max-width: 100%;
-    max-height: 420px;
+    max-height: 450px;
     margin: 20px auto;
     border-radius: 8px;
     object-fit: contain;
@@ -91,6 +96,10 @@ img {
     background: #f1f5f9;
     border-radius: 8px;
     cursor: pointer;
+}
+
+.option:hover {
+    background: #e2e8f0;
 }
 
 button {
@@ -107,6 +116,10 @@ button {
     color: white;
     width: 100%;
     margin: 15px 0;
+}
+
+.main-button:hover {
+    background: #1d4ed8;
 }
 
 .review {
@@ -191,7 +204,12 @@ button:disabled {
     cursor: default;
 }
 
+#feedback7 {
+    font-weight: bold;
+}
+
 @media print {
+
     button {
         display: none !important;
     }
@@ -203,7 +221,9 @@ button:disabled {
     .question {
         break-inside: avoid;
     }
+
 }
+
 </style>
 </head>
 
@@ -212,39 +232,61 @@ button:disabled {
 <div class="container">
 
 <header>
+
     <h1>¿Qué explicó el profe?</h1>
-    <p>Quiz de Geografía</p>
-    <p>7 preguntas | 10 puntos</p>
+
+    <p>🌎 Quiz de Geografía</p>
+
+    <p>7 preguntas · Calificación sobre 10</p>
+
 </header>
 
 <div class="question">
+
     <label for="studentName">
         <strong>Nombre completo del alumno</strong>
     </label>
+
     <br><br>
-    <input type="text" id="studentName"
+
+    <input type="text"
+           id="studentName"
            placeholder="Escribe tu nombre completo">
+
 </div>
 
 <div id="reviewPanel">
-    <h3>Revisión en clase</h3>
-    <p>Tus respuestas están bloqueadas.</p>
-    <p>Escucha al profesor y selecciona si cada una
-    de tus respuestas es correcta o incorrecta.</p>
 
-    <p id="progressText">0 de 6 respuestas revisadas</p>
+    <h3>🔒 Examen finalizado</h3>
+
+    <p>Tus respuestas ya están bloqueadas.</p>
+
+    <p>
+        Escucha al profesor y selecciona si cada
+        una de tus respuestas es correcta o incorrecta.
+    </p>
+
+    <p id="progressText">
+        0 de 6 respuestas revisadas
+    </p>
 
     <div id="progressBar">
         <div id="progressFill"></div>
     </div>
+
 </div>
 
 <h2>I. ¿Qué recuerdas de estos países?</h2>
 
-<p>Escribe un dato importante que explicó el profesor
-sobre cada país. Utiliza las pistas para recordar.</p>
+<p>
+    Escribe un dato importante que explicó el profesor
+    sobre cada país. Utiliza las pistas para recordar.
+</p>
+
+<!-- PREGUNTA 1 -->
 
 <div class="question" id="card1">
+
     <h3>1. Myanmar 🇲🇲</h3>
 
     <p class="hint">
@@ -252,22 +294,28 @@ sobre cada país. Utiliza las pistas para recordar.</p>
     </p>
 
     <textarea id="q1"
-              placeholder="Escribe tu respuesta..."></textarea>
+        placeholder="Escribe tu respuesta..."></textarea>
 
     <div class="review" id="review1">
+
         <button class="correct"
-                onclick="markAnswer(1, true)">
+            onclick="markAnswer(1, true)">
             ✓ Correcto
         </button>
 
         <button class="incorrect"
-                onclick="markAnswer(1, false)">
+            onclick="markAnswer(1, false)">
             ✗ Incorrecto
         </button>
+
     </div>
+
 </div>
 
+<!-- PREGUNTA 2 -->
+
 <div class="question" id="card2">
+
     <h3>2. Kirguistán 🇰🇬</h3>
 
     <p class="hint">
@@ -275,22 +323,28 @@ sobre cada país. Utiliza las pistas para recordar.</p>
     </p>
 
     <textarea id="q2"
-              placeholder="Escribe tu respuesta..."></textarea>
+        placeholder="Escribe tu respuesta..."></textarea>
 
     <div class="review" id="review2">
+
         <button class="correct"
-                onclick="markAnswer(2, true)">
+            onclick="markAnswer(2, true)">
             ✓ Correcto
         </button>
 
         <button class="incorrect"
-                onclick="markAnswer(2, false)">
+            onclick="markAnswer(2, false)">
             ✗ Incorrecto
         </button>
+
     </div>
+
 </div>
 
+<!-- PREGUNTA 3 -->
+
 <div class="question" id="card3">
+
     <h3>3. Nepal 🇳🇵</h3>
 
     <p class="hint">
@@ -298,22 +352,28 @@ sobre cada país. Utiliza las pistas para recordar.</p>
     </p>
 
     <textarea id="q3"
-              placeholder="Escribe tu respuesta..."></textarea>
+        placeholder="Escribe tu respuesta..."></textarea>
 
     <div class="review" id="review3">
+
         <button class="correct"
-                onclick="markAnswer(3, true)">
+            onclick="markAnswer(3, true)">
             ✓ Correcto
         </button>
 
         <button class="incorrect"
-                onclick="markAnswer(3, false)">
+            onclick="markAnswer(3, false)">
             ✗ Incorrecto
         </button>
+
     </div>
+
 </div>
 
+<!-- PREGUNTA 4 -->
+
 <div class="question" id="card4">
+
     <h3>4. Laos 🇱🇦</h3>
 
     <p class="hint">
@@ -321,74 +381,94 @@ sobre cada país. Utiliza las pistas para recordar.</p>
     </p>
 
     <textarea id="q4"
-              placeholder="Escribe tu respuesta..."></textarea>
+        placeholder="Escribe tu respuesta..."></textarea>
 
     <div class="review" id="review4">
+
         <button class="correct"
-                onclick="markAnswer(4, true)">
+            onclick="markAnswer(4, true)">
             ✓ Correcto
         </button>
 
         <button class="incorrect"
-                onclick="markAnswer(4, false)">
+            onclick="markAnswer(4, false)">
             ✗ Incorrecto
         </button>
+
     </div>
+
 </div>
 
 <h2>II. Identifica los ríos</h2>
 
-<p>Observa los mapas y escribe el nombre de cada río.</p>
+<p>
+    Observa los mapas y escribe el nombre
+    del río correspondiente.
+</p>
+
+<!-- PREGUNTA 5 -->
 
 <div class="question" id="card5">
+
     <h3>5. ¿Qué río es este?</h3>
 
-    <img src="image.webp" alt="Mapa del primer río">
+    <img src="./1.png" alt="Mapa del primer río">
 
     <textarea id="q5"
-              placeholder="Nombre del río..."></textarea>
+        placeholder="Nombre del río..."></textarea>
 
     <div class="review" id="review5">
+
         <button class="correct"
-                onclick="markAnswer(5, true)">
+            onclick="markAnswer(5, true)">
             ✓ Correcto
         </button>
 
         <button class="incorrect"
-                onclick="markAnswer(5, false)">
+            onclick="markAnswer(5, false)">
             ✗ Incorrecto
         </button>
+
     </div>
+
 </div>
 
+<!-- PREGUNTA 6 -->
+
 <div class="question" id="card6">
+
     <h3>6. ¿Qué río es este?</h3>
 
-    <img src="image(1).webp" alt="Mapa del segundo río">
+    <img src="./2.png" alt="Mapa del segundo río">
 
     <textarea id="q6"
-              placeholder="Nombre del río..."></textarea>
+        placeholder="Nombre del río..."></textarea>
 
     <div class="review" id="review6">
+
         <button class="correct"
-                onclick="markAnswer(6, true)">
+            onclick="markAnswer(6, true)">
             ✓ Correcto
         </button>
 
         <button class="incorrect"
-                onclick="markAnswer(6, false)">
+            onclick="markAnswer(6, false)">
             ✗ Incorrecto
         </button>
+
     </div>
+
 </div>
 
 <h2>III. ¿Pusiste atención?</h2>
+
+<!-- PREGUNTA 7 -->
 
 <div class="question" id="card7">
 
     <h3>7. ¿Qué dije que es este señor?</h3>
 
-    <img src="image(2).webp" alt="Personaje visto en clase">
+    <img src="./3.png" alt="Personaje visto en clase">
 
     <label class="option">
         <input type="radio" name="q7" value="A">
@@ -419,28 +499,41 @@ sobre cada país. Utiliza las pistas para recordar.</p>
 
 </div>
 
-<button class="main-button" id="submitExam"
+<button class="main-button"
+        id="submitExam"
         onclick="finishExam()">
-    Finalizar examen
+
+    Finalizar examen 🔒
+
 </button>
 
-<button class="main-button" id="finishReview"
+<button class="main-button"
+        id="finishReview"
         style="display:none"
         onclick="calculateGrade()">
+
     Obtener calificación final
+
 </button>
+
+<!-- RESULTADOS -->
 
 <div id="results">
 
-    <h2 style="color:white">Resultado final</h2>
+    <h2 style="color:white">
+        Resultado final
+    </h2>
 
     <h3 id="resultName"></h3>
 
     <div id="grade"></div>
 
     <p id="percentage"></p>
+
     <p id="correctCount"></p>
+
     <p id="incorrectCount"></p>
+
     <p id="resultDate"></p>
 
     <button onclick="downloadResults()">
@@ -489,9 +582,14 @@ function finishExam() {
     let unanswered = [];
 
     for (let i = 1; i <= 6; i++) {
-        if (!document.getElementById("q" + i).value.trim()) {
+
+        if (!document.getElementById("q" + i)
+            .value.trim()) {
+
             unanswered.push(i);
+
         }
+
     }
 
     const selected = document.querySelector(
@@ -503,6 +601,7 @@ function finishExam() {
     }
 
     if (unanswered.length > 0) {
+
         const proceed = confirm(
             "Tienes preguntas sin responder: " +
             unanswered.join(", ") +
@@ -510,10 +609,11 @@ function finishExam() {
         );
 
         if (!proceed) return;
+
     }
 
     const confirmed = confirm(
-        "¿Seguro que deseas finalizar? " +
+        "¿Seguro que deseas finalizar el examen? " +
         "Ya no podrás modificar tus respuestas."
     );
 
@@ -544,6 +644,7 @@ function finishExam() {
                 selected.value === "D";
 
     const card = document.getElementById("card7");
+
     const feedback = document.getElementById("feedback7");
 
     if (grades[7]) {
@@ -564,6 +665,7 @@ function finishExam() {
             "Respuesta correcta: un analista geopolítico.";
 
         feedback.style.color = "#dc2626";
+
     }
 
     document.getElementById("reviewPanel")
@@ -580,8 +682,13 @@ function markAnswer(number, correct) {
         .value.trim();
 
     if (!answer && correct) {
-        alert("Una respuesta vacía no puede ser correcta.");
+
+        alert(
+            "Una respuesta vacía no puede ser correcta."
+        );
+
         return;
+
     }
 
     grades[number] = correct;
@@ -605,16 +712,23 @@ function markAnswer(number, correct) {
     if (correct) {
 
         card.classList.add("right-answer");
-        buttons[0].classList.add("selected-correct");
+
+        buttons[0].classList.add(
+            "selected-correct"
+        );
 
     } else {
 
         card.classList.add("wrong-answer");
-        buttons[1].classList.add("selected-incorrect");
+
+        buttons[1].classList.add(
+            "selected-incorrect"
+        );
 
     }
 
     updateProgress();
+
 }
 
 function updateProgress() {
@@ -622,9 +736,11 @@ function updateProgress() {
     let reviewed = 0;
 
     for (let i = 1; i <= 6; i++) {
+
         if (grades[i] !== undefined) {
             reviewed++;
         }
+
     }
 
     document.getElementById("progressText")
@@ -633,6 +749,7 @@ function updateProgress() {
 
     document.getElementById("progressFill")
         .style.width = (reviewed / 6 * 100) + "%";
+
 }
 
 function calculateGrade() {
@@ -642,13 +759,20 @@ function calculateGrade() {
     for (let i = 1; i <= 6; i++) {
 
         if (grades[i] === undefined) {
-            alert("Todavía falta revisar la pregunta " + i);
+
+            alert(
+                "Todavía falta revisar la pregunta " + i
+            );
 
             document.getElementById("card" + i)
-                .scrollIntoView({ behavior: "smooth" });
+                .scrollIntoView({
+                    behavior: "smooth"
+                });
 
             return;
+
         }
+
     }
 
     if (!confirm(
@@ -686,7 +810,8 @@ function calculateGrade() {
         "✗ Respuestas incorrectas: " + (7 - totalCorrect);
 
     document.getElementById("resultDate")
-        .textContent = new Date().toLocaleString("es-MX");
+        .textContent =
+        new Date().toLocaleString("es-MX");
 
     document.querySelectorAll(".review button")
         .forEach(button => {
@@ -700,7 +825,10 @@ function calculateGrade() {
         .style.display = "block";
 
     document.getElementById("results")
-        .scrollIntoView({ behavior: "smooth" });
+        .scrollIntoView({
+            behavior: "smooth"
+        });
+
 }
 
 function downloadResults() {
@@ -711,24 +839,33 @@ function downloadResults() {
         .getElementById("studentName").value;
 
     let report = "¿QUÉ EXPLICÓ EL PROFE?\n";
+
     report += "Quiz de Geografía\n\n";
+
     report += "Alumno: " + name + "\n";
+
     report += "Fecha: " +
         new Date().toLocaleString("es-MX") + "\n";
 
-    report += "Calificación: " + finalGrade + "/10\n";
-    report += "Aciertos: " + totalCorrect + "/7\n\n";
+    report += "Calificación: " +
+        finalGrade + "/10\n";
+
+    report += "Aciertos: " +
+        totalCorrect + "/7\n\n";
 
     for (let i = 1; i <= 6; i++) {
 
-        report += i + ". " + questions[i - 1] + "\n";
+        report += i + ". " +
+            questions[i - 1] + "\n";
 
         report += "Respuesta: " +
-            document.getElementById("q" + i).value + "\n";
+            document.getElementById("q" + i)
+            .value + "\n";
 
         report += "Evaluación: " +
             (grades[i] ? "Correcto" : "Incorrecto") +
             "\n\n";
+
     }
 
     const selected = document.querySelector(
@@ -760,19 +897,33 @@ function downloadResults() {
         name.replace(/[^a-zA-Z0-9áéíóúñ]/gi, "_") +
         ".txt";
 
+    document.body.appendChild(link);
+
     link.click();
 
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    link.remove();
+
+    setTimeout(
+        () => URL.revokeObjectURL(url),
+        1000
+    );
+
 }
 
-window.addEventListener("beforeunload", function(event) {
+window.addEventListener(
+    "beforeunload",
+    function(event) {
 
-    if (phase === "review") {
-        event.preventDefault();
-        event.returnValue = "";
+        if (phase === "review") {
+
+            event.preventDefault();
+
+            event.returnValue = "";
+
+        }
+
     }
-
-});
+);
 
 </script>
 
